@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Threat Database - KnowYourCyber</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-database">
+    <nav>
+        <div class="nav-container">
+            <h1><a href="index.html" class="logo">🛡️ KnowYourCyber</a></h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="database.html" class="active">Threat Database</a></li>
+                <li><a href="check.html">Check Your Data</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="database-header">
+            <h2>Cyber Threat Database</h2>
+            <p>Browse known data breaches and leaks</p>
+            
+            <div class="filters">
+                <input type="text" id="searchInput" placeholder="Search by company or type...">
+                <select id="severityFilter">
+                    <option value="all">All Severities</option>
+                    <option value="Critical">Critical</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="stats" id="stats">
+            <div class="stat-card">
+                <h3 id="totalBreaches">0</h3>
+                <p>Total Breaches</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="totalRecords">0</h3>
+                <p>Records Affected</p>
+            </div>
+        </section>
+
+        <section class="database-grid" id="databaseGrid">
+            <p class="loading">Loading database...</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 KnowYourCyber - A Charitable Organization</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

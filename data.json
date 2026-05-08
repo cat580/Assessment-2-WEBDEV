@@ -1,0 +1,94 @@
+{
+  "breaches": [
+    {
+      "company": "TechCorp Solutions",
+      "date": "2023-08-15",
+      "records": 2500000,
+      "severity": "Critical",
+      "type": "SQL Injection",
+      "dataCompromised": ["Emails", "Passwords", "Credit Cards"],
+      "affectedUsers": ["john.doe@email.com", "sarah.smith@email.com", "test@example.com"]
+    },
+    {
+      "company": "SocialHub Network",
+      "date": "2023-06-22",
+      "records": 5000000,
+      "severity": "High",
+      "type": "API Vulnerability",
+      "dataCompromised": ["Usernames", "Emails", "Phone Numbers"],
+      "affectedUsers": ["mike.jones@email.com", "admin@test.com", "user123"]
+    },
+    {
+      "company": "CloudStore Inc",
+      "date": "2023-11-03",
+      "records": 1200000,
+      "severity": "Critical",
+      "type": "Data Leak",
+      "dataCompromised": ["Emails", "Passwords", "Personal Info"],
+      "affectedUsers": ["emily.brown@email.com", "demo@user.com"]
+    },
+    {
+      "company": "GameZone Platform",
+      "date": "2023-04-10",
+      "records": 3500000,
+      "severity": "High",
+      "type": "Phishing Attack",
+      "dataCompromised": ["Usernames", "Passwords", "Payment Info"],
+      "affectedUsers": ["gamer123", "player456", "test@example.com"]
+    },
+    {
+      "company": "HealthTrack App",
+      "date": "2023-09-28",
+      "records": 800000,
+      "severity": "Critical",
+      "type": "Ransomware",
+      "dataCompromised": ["Medical Records", "SSN", "Addresses"],
+      "affectedUsers": ["patient@health.com", "john.doe@email.com"]
+    },
+    {
+      "company": "ShopEasy Retail",
+      "date": "2023-07-14",
+      "records": 4200000,
+      "severity": "High",
+      "type": "Payment Skimming",
+      "dataCompromised": ["Credit Cards", "Billing Addresses", "Emails"],
+      "affectedUsers": ["shopper@email.com", "buyer123"]
+    },
+    {
+      "company": "EduLearn Portal",
+      "date": "2023-10-05",
+      "records": 950000,
+      "severity": "Medium",
+      "type": "Misconfiguration",
+      "dataCompromised": ["Student IDs", "Emails", "Grades"],
+      "affectedUsers": ["student@edu.com", "teacher@school.com"]
+    },
+    {
+      "company": "BankSecure Online",
+      "date": "2023-12-01",
+      "records": 1800000,
+      "severity": "Critical",
+      "type": "Credential Stuffing",
+      "dataCompromised": ["Account Numbers", "Passwords", "SSN"],
+      "affectedUsers": ["account@bank.com", "customer@email.com"]
+    },
+    {
+      "company": "FitLife Tracker",
+      "date": "2023-05-19",
+      "records": 650000,
+      "severity": "Medium",
+      "type": "Third-Party Breach",
+      "dataCompromised": ["Emails", "Location Data", "Health Metrics"],
+      "affectedUsers": ["fitness@user.com", "athlete123"]
+    },
+    {
+      "company": "TravelBooker Pro",
+      "date": "2023-03-25",
+      "records": 2100000,
+      "severity": "High",
+      "type": "Database Exposure",
+      "dataCompromised": ["Passports", "Credit Cards", "Addresses"],
+      "affectedUsers": ["traveler@email.com", "tourist@world.com"]
+    }
+  ]
+}

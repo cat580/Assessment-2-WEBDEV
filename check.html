@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Your Data - KnowYourCyber</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-check">
+    <nav>
+        <div class="nav-container">
+            <h1><a href="index.html" class="logo">🛡️ KnowYourCyber</a></h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="database.html">Threat Database</a></li>
+                <li><a href="check.html" class="active">Check Your Data</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="check-section">
+            <h2>Check If Your Data Was Compromised</h2>
+            <p>Enter your email or username to see if it appears in known breaches</p>
+            
+            <div class="check-form">
+                <input type="text" id="checkInput" placeholder="Enter email or username">
+                <button id="checkBtn">Check Now</button>
+            </div>
+
+            <div id="checkResult" class="check-result hidden"></div>
+        </section>
+
+        <section class="tips">
+            <h3>🔒 Security Tips</h3>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">🔑</div>
+                    <h4>Use Strong Passwords</h4>
+                    <p>Mix uppercase, lowercase, numbers, and symbols</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🔄</div>
+                    <h4>Enable 2FA</h4>
+                    <p>Add an extra layer of security to your accounts</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">⚠️</div>
+                    <h4>Stay Alert</h4>
+                    <p>Watch for phishing emails and suspicious links</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 KnowYourCyber - A Charitable Organization</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
